@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "attendance_face_recognizition" "\0"
+            VALUE "FileDescription", "attendance_face_recognition" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "attendance_face_recognizition" "\0"
+            VALUE "InternalName", "attendance_face_recognition" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "attendance_face_recognizition.exe" "\0"
-            VALUE "ProductName", "attendance_face_recognizition" "\0"
+            VALUE "OriginalFilename", "attendance_face_recognition.exe" "\0"
+            VALUE "ProductName", "attendance_face_recognition" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

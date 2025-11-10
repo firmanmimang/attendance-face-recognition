@@ -1,4 +1,4 @@
-package com.example.attendance_face_recognizition
+package com.example.attendance_face_recognition
 
 import io.flutter.embedding.android.FlutterActivity
 

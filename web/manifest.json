@@ -1,6 +1,6 @@
 {
-    "name": "attendance_face_recognizition",
-    "short_name": "attendance_face_recognizition",
+    "name": "attendance_face_recognition",
+    "short_name": "attendance_face_recognition",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

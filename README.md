@@ -1,4 +1,4 @@
-# attendance_face_recognizition
+# attendance_face_recognition
 
 A new Flutter project.
 
